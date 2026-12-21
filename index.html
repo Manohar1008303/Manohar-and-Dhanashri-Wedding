@@ -229,7 +229,7 @@ select option{color:#1a1128}
 .families>div{padding:26px 14px}
 .families .fn{font-family:"Great Vibes",cursive;font-size:44px;padding:.12em .4em;line-height:1.2;display:block;margin:0}
 .families .of{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--muted);font-size:17px;margin:2px 0}
-.families .pn{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:19px;color:#efe4ff;margin:0}
+.families .pn{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:19px;color:#efe4ff;margin:0;white-space:pre-line}
 @media (max-width:520px){.families{grid-template-columns:1fr}}
 .guest-note{max-width:460px;margin:0 auto;padding:34px 26px}
 .guest-note .msg{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;line-height:1.6;color:#efe4ff;margin:6px 0 16px}
@@ -417,8 +417,10 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     <div class="wrap">
       <div class="rv"><p class="kicker">Our families</p><h2 class="foil">With their blessings</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Together with our families, we joyfully invite you.</p></div>
       <div class="families rv">
-        <div class="lux"><p class="kicker">The groom</p><p class="fn foil" data-k="groom">Manohar</p><p class="of">Son of</p><p class="pn" data-k="groomParents">Mr. Mahavir Appaji Gourai &amp; Mrs. Savita Mahavir Gourai</p><p class="of" style="margin-top:14px">With his brother</p><p class="pn" data-k="groomBrother">Sandip Mahavir Gourai</p></div>
-        <div class="lux"><p class="kicker">The bride</p><p class="fn foil" data-k="bride">Dhanashri</p><p class="of">Daughter of</p><p class="pn" data-k="brideParents">Mr. Bharat Shantinath Katge &amp; Mrs. Sushma Bharat Katge</p><p class="of" style="margin-top:14px">With her sister &amp; brother-in-law</p><p class="pn" data-k="brideSister">Vishakha &amp; Shubham Patil</p></div>
+        <div class="lux"><p class="kicker">The groom</p><p class="fn foil" data-k="groom">Manohar</p><p class="of">Son of</p><p class="pn" data-k="groomParents">Mr. Mahavir Appaji Gourai &amp;
+Mrs. Savita Mahavir Gourai</p><p class="of" style="margin-top:14px">With his brother</p><p class="pn" data-k="groomBrother">Sandip Mahavir Gourai</p></div>
+        <div class="lux"><p class="kicker">The bride</p><p class="fn foil" data-k="bride">Dhanashri</p><p class="of">Daughter of</p><p class="pn" data-k="brideParents">Mr. Bharat Shantinath Katge &amp;
+Mrs. Sushma Bharat Katge</p><p class="of" style="margin-top:14px">With her sister &amp; brother-in-law</p><p class="pn" data-k="brideSister">Vishakha &amp; Shubham Patil</p></div>
       </div>
     </div>
   </section>
@@ -497,9 +499,9 @@ const CONFIG={
   "mapQuery": "16.3603183,74.4079323",
   "rsvpWhatsApp": "919162881008",
   "groomBrother": "Sandip Mahavir Gourai",
-  "groomParents": "Mr. Mahavir Appaji Gourai & Mrs. Savita Mahavir Gourai",
+  "groomParents": "Mr. Mahavir Appaji Gourai &\nMrs. Savita Mahavir Gourai",
   "brideSister": "Vishakha & Shubham Patil",
-  "brideParents": "Mr. Bharat Shantinath Katge & Mrs. Sushma Bharat Katge",
+  "brideParents": "Mr. Bharat Shantinath Katge &\nMrs. Sushma Bharat Katge",
   "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
   "events": [
     {

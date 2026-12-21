@@ -400,7 +400,7 @@ select option{color:#1a1128}
 .families>div{padding:26px 14px}
 .families .fn{font-family:"Great Vibes",cursive;font-size:44px;padding:.12em .4em;line-height:1.2;display:block;margin:0}
 .families .of{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--muted);font-size:17px;margin:2px 0}
-.families .pn{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:19px;color:#efe4ff;margin:0}
+.families .pn{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:19px;color:#efe4ff;margin:0;white-space:pre-line}
 @media (max-width:520px){.families{grid-template-columns:1fr}}
 .guest-note{max-width:460px;margin:0 auto;padding:34px 26px}
 .guest-note .msg{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;line-height:1.6;color:#efe4ff;margin:6px 0 16px}
