@@ -46,6 +46,7 @@ DEFAULT_DETAILS = {
     "venueName": "[Venue name]",
     "mapQuery": "[Venue name, Town]",
     "rsvpWhatsApp": "",
+    "groomBrother": "Sandip Mahavir Gourai",
     "groomParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "brideParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
@@ -579,7 +580,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     <div class="wrap">
       <div class="rv"><p class="kicker">Our families</p><h2 class="foil">With their blessings</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Together with our families, we joyfully invite you.</p></div>
       <div class="families rv">
-        <div class="lux"><p class="kicker">The groom</p><p class="fn foil" data-k="groom">{{groom}}</p><p class="of">Son of</p><p class="pn" data-k="groomParents">{{groomParents}}</p></div>
+        <div class="lux"><p class="kicker">The groom</p><p class="fn foil" data-k="groom">{{groom}}</p><p class="of">Son of</p><p class="pn" data-k="groomParents">{{groomParents}}</p><p class="of" style="margin-top:14px">With his brother</p><p class="pn" data-k="groomBrother">{{groomBrother}}</p></div>
         <div class="lux"><p class="kicker">The bride</p><p class="fn foil" data-k="bride">{{bride}}</p><p class="of">Daughter of</p><p class="pn" data-k="brideParents">{{brideParents}}</p></div>
       </div>
     </div>
@@ -588,7 +589,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
   <section id="photos">
     <div class="wrap">
       <div class="rv"><p class="kicker">Moments</p><h2 class="foil">Our photos</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A few moments we cherish.</p></div>
-      <div class="photos rv"><div class="photo wide lux"><img src="photos/family.jpg" alt="Manohar and Dhanashri with their parents" loading="lazy"></div><div class="photo lux"><img src="photos/couple-garland.jpg" alt="Manohar and Dhanashri with garlands" loading="lazy" style="object-position:50% 28%"></div><div class="photo lux"><img src="photos/couple-portrait.jpg" alt="Manohar and Dhanashri" loading="lazy" style="object-position:50% 30%"></div></div>
+      <div class="photos rv"><div class="photo wide lux"><img src="family.jpg" alt="Manohar and Dhanashri with their parents" loading="lazy"></div><div class="photo lux"><img src="couple-garland.jpg" alt="Manohar and Dhanashri with garlands" loading="lazy" style="object-position:50% 28%"></div><div class="photo lux"><img src="couple-portrait.jpg" alt="Manohar and Dhanashri" loading="lazy" style="object-position:50% 30%"></div></div>
     </div>
   </section>
 
