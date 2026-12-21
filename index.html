@@ -375,9 +375,9 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
       <div class="scratch">
         <div class="reveal-card">
           <svg class="icon" width="34" height="34"><use href="#lotus"/></svg>
-          <div class="d foil" data-k="dateText">Date to be confirmed</div>
-          <div class="t" data-k="timeText">[Muhurat time]</div>
-          <div class="t" data-k="town">Venue, Town</div>
+          <div class="d foil" data-k="dateText">1 January 2027</div>
+          <div class="t" data-k="timeText">12:31 PM</div>
+          <div class="t" data-k="town">Nipani</div>
         </div>
         <canvas id="scratchCanvas" aria-label="Gold scratch area. Scratch to reveal the date"></canvas>
       </div>
@@ -415,13 +415,6 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     </div>
   </section>
 
-  <section id="story">
-    <div class="wrap">
-      <div class="rv"><p class="kicker">Our story</p><h2 class="foil">How it began</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A few little moments that brought us here.</p></div>
-      <div class="story" id="storyList"></div>
-    </div>
-  </section>
-
   <section id="photos">
     <div class="wrap">
       <div class="rv"><p class="kicker">Moments</p><h2 class="foil">Our photos</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Couple photos will go here.</p></div>
@@ -437,20 +430,10 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     </div>
   </section>
 
-  <section id="dress">
-    <div class="wrap">
-      <div class="rv"><p class="kicker">What to wear</p><h2 class="foil">Dress code</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A little guide to match the celebrations.</p></div>
-      <div class="dress rv">
-        <div class="lux"><p class="kicker">Women</p><h3>Graceful pastels</h3><p data-k="dressWomen">Sarees or lehengas in lilac, blush or ivory.</p><div class="swatches"><span style="background:#cbbde8"></span><span style="background:#f2c6d6"></span><span style="background:#f4e7c6"></span></div></div>
-        <div class="lux"><p class="kicker">Men</p><h3>Classic kurta</h3><p data-k="dressMen">Kurta in ivory, lilac or beige.</p><div class="swatches"><span style="background:#f7f2e8"></span><span style="background:#b7a6da"></span><span style="background:#d9c7a3"></span></div></div>
-      </div>
-    </div>
-  </section>
-
   <section id="venue">
     <div class="wrap rv">
       <p class="kicker">Venue</p><h2 class="foil">Where we celebrate</h2><svg class="divider"><use href="#div"/></svg>
-      <p class="lead"><strong data-k="venueName" style="color:#efe4ff;font-weight:500">[Venue name]</strong><br><span data-k="town">Venue, Town</span></p>
+      <p class="lead"><strong data-k="venueName" style="color:#efe4ff;font-weight:500">Brahmanatha Bhavana</strong><br><span data-k="town">Nipani</span></p>
       <a class="btn" id="mapBtn" target="_blank" rel="noopener">View on Google Maps</a>
     </div>
   </section>
@@ -486,7 +469,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     <p class="kicker">|| Jai Jinendra ||</p>
     <p style="margin:0">With love and blessings of our families</p>
     <p class="script foil"><span data-k="groom">Manohar</span> &amp; <span data-k="bride">Dhanashri</span></p>
-    <p data-k="dateText">Date to be confirmed</p>
+    <p data-k="dateText">1 January 2027</p>
     <p style="font-size:11px;opacity:.45;margin-top:18px">v5</p>
   </footer>
 </main>
@@ -498,55 +481,26 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
 const CONFIG={
   "groom": "Manohar",
   "bride": "Dhanashri",
-  "weddingDateISO": "2027-02-14T10:30:00+05:30",
-  "dateText": "Date to be confirmed",
-  "timeText": "[Muhurat time]",
-  "town": "Venue, Town",
-  "venueName": "[Venue name]",
-  "mapQuery": "[Venue name, Town]",
+  "weddingDateISO": "2027-01-01T12:31:00+05:30",
+  "dateText": "1 January 2027",
+  "timeText": "12:31 PM",
+  "town": "Nipani",
+  "venueName": "Brahmanatha Bhavana",
+  "mapQuery": "16.3603183,74.4079323",
   "rsvpWhatsApp": "",
-  "dressWomen": "Sarees or lehengas in lilac, blush or ivory.",
-  "dressMen": "Kurta in ivory, lilac or beige.",
   "groomParents": "Mr. [Father's name] & Mrs. [Mother's name]",
   "brideParents": "Mr. [Father's name] & Mrs. [Mother's name]",
   "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
-  "story": [
-    {
-      "when": "[Year]",
-      "title": "How we met",
-      "text": "A few lines about the day you first met."
-    },
-    {
-      "when": "[Year]",
-      "title": "The question",
-      "text": "A few lines about the proposal or the families meeting."
-    },
-    {
-      "when": "[Wedding date]",
-      "title": "Forever begins",
-      "text": "A few lines about this new chapter."
-    }
-  ],
   "events": [
     {
-      "name": "Mehendi",
-      "when": "[Date] · [Time]",
-      "venue": "[Venue name, Town]"
+      "name": "Haladi",
+      "when": "31 December 2026 · 6:00 PM",
+      "venue": "Brahmanatha Bhavana, Nipani"
     },
     {
-      "name": "Vinayakyantra Puja",
-      "when": "[Date] · [Time]",
-      "venue": "[Venue name, Town]"
-    },
-    {
-      "name": "Phere",
-      "when": "[Date] · [Muhurat time]",
-      "venue": "[Venue name, Town]"
-    },
-    {
-      "name": "Reception",
-      "when": "[Date] · [Time]",
-      "venue": "[Venue name, Town]"
+      "name": "Marriage Ceremony",
+      "when": "1 January 2027 · 12:31 PM",
+      "venue": "Brahmanatha Bhavana, Nipani"
     }
   ],
   "foodNote": "Pure Jain bhojan will be served. Meals are planned before sunset."
@@ -622,11 +576,9 @@ const CONFIG={
   if('IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>fall.classList.toggle('off',!e.isIntersecting)),{threshold:.25}).observe(hero);
 
   /* Build lists */
-  CONFIG.story.forEach(s=>{const d=document.createElement('div');d.className='s lux rv';d.innerHTML='<p class="w"></p><h3></h3><p class="x"></p>';
-    d.querySelector('.w').textContent=s.when;d.querySelector('h3').textContent=s.title;d.querySelector('.x').textContent=s.text;$('#storyList').appendChild(d);});
   CONFIG.events.forEach(e=>{const d=document.createElement('div');d.className='ev lux';d.innerHTML='<span class="dot"></span><p class="time"></p><h3 class="foil"></h3><p class="v"></p><a target="_blank" rel="noopener">Get directions →</a>';
     d.querySelector('.time').textContent=e.when;d.querySelector('h3').textContent=e.name;d.querySelector('.v').textContent=e.venue;
-    d.querySelector('a').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.venue);$('#eventList').appendChild(d);});
+    d.querySelector('a').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapQuery);$('#eventList').appendChild(d);});
   $('#mapBtn').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapQuery);
   document.querySelectorAll('#mantra p.m span').forEach((s,i)=>s.style.transitionDelay=(0.3+i*0.25)+'s');
 

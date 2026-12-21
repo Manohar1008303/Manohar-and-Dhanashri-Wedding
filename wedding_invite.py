@@ -46,21 +46,12 @@ DEFAULT_DETAILS = {
     "venueName": "[Venue name]",
     "mapQuery": "[Venue name, Town]",
     "rsvpWhatsApp": "",
-    "dressWomen": "Sarees or lehengas in lilac, blush or ivory.",
-    "dressMen": "Kurta in ivory, lilac or beige.",
     "groomParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "brideParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
-    "story": [
-        {"when": "[Year]", "title": "How we met", "text": "A few lines about the day you first met."},
-        {"when": "[Year]", "title": "The question", "text": "A few lines about the proposal or the families meeting."},
-        {"when": "[Wedding date]", "title": "Forever begins", "text": "A few lines about this new chapter."},
-    ],
     "events": [
-        {"name": "Mehendi", "when": "[Date] · [Time]", "venue": "[Venue name, Town]"},
-        {"name": "Vinayakyantra Puja", "when": "[Date] · [Time]", "venue": "[Venue name, Town]"},
-        {"name": "Phere", "when": "[Date] · [Muhurat time]", "venue": "[Venue name, Town]"},
-        {"name": "Reception", "when": "[Date] · [Time]", "venue": "[Venue name, Town]"},
+        {"name": "Haladi", "when": "31 December 2026 · 6:00 PM", "venue": "Brahmanatha Bhavana, Nipani"},
+        {"name": "Marriage Ceremony", "when": "1 January 2027 · 12:31 PM", "venue": "Brahmanatha Bhavana, Nipani"},
     ],
     "foodNote": "Pure Jain bhojan will be served. Meals are planned before sunset.",
 }
@@ -593,13 +584,6 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     </div>
   </section>
 
-  <section id="story">
-    <div class="wrap">
-      <div class="rv"><p class="kicker">Our story</p><h2 class="foil">How it began</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A few little moments that brought us here.</p></div>
-      <div class="story" id="storyList"></div>
-    </div>
-  </section>
-
   <section id="photos">
     <div class="wrap">
       <div class="rv"><p class="kicker">Moments</p><h2 class="foil">Our photos</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Couple photos will go here.</p></div>
@@ -612,16 +596,6 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
       <div class="rv"><p class="kicker">Programme</p><h2 class="foil">Wedding timeline</h2><svg class="divider"><use href="#div"/></svg><p class="lead">We would love to have you with us at every function.</p></div>
       <div class="timeline rv" id="eventList"><span class="rail"></span></div>
       <p class="food lux rv" data-k="foodNote">{{foodNote}}</p>
-    </div>
-  </section>
-
-  <section id="dress">
-    <div class="wrap">
-      <div class="rv"><p class="kicker">What to wear</p><h2 class="foil">Dress code</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A little guide to match the celebrations.</p></div>
-      <div class="dress rv">
-        <div class="lux"><p class="kicker">Women</p><h3>Graceful pastels</h3><p data-k="dressWomen">{{dressWomen}}</p><div class="swatches"><span style="background:#cbbde8"></span><span style="background:#f2c6d6"></span><span style="background:#f4e7c6"></span></div></div>
-        <div class="lux"><p class="kicker">Men</p><h3>Classic kurta</h3><p data-k="dressMen">{{dressMen}}</p><div class="swatches"><span style="background:#f7f2e8"></span><span style="background:#b7a6da"></span><span style="background:#d9c7a3"></span></div></div>
-      </div>
     </div>
   </section>
 
@@ -745,11 +719,9 @@ const CONFIG=__CONFIG_JSON__;
   if('IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>fall.classList.toggle('off',!e.isIntersecting)),{threshold:.25}).observe(hero);
 
   /* Build lists */
-  CONFIG.story.forEach(s=>{const d=document.createElement('div');d.className='s lux rv';d.innerHTML='<p class="w"></p><h3></h3><p class="x"></p>';
-    d.querySelector('.w').textContent=s.when;d.querySelector('h3').textContent=s.title;d.querySelector('.x').textContent=s.text;$('#storyList').appendChild(d);});
   CONFIG.events.forEach(e=>{const d=document.createElement('div');d.className='ev lux';d.innerHTML='<span class="dot"></span><p class="time"></p><h3 class="foil"></h3><p class="v"></p><a target="_blank" rel="noopener">Get directions →</a>';
     d.querySelector('.time').textContent=e.when;d.querySelector('h3').textContent=e.name;d.querySelector('.v').textContent=e.venue;
-    d.querySelector('a').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.venue);$('#eventList').appendChild(d);});
+    d.querySelector('a').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapQuery);$('#eventList').appendChild(d);});
   $('#mapBtn').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapQuery);
   document.querySelectorAll('#mantra p.m span').forEach((s,i)=>s.style.transitionDelay=(0.3+i*0.25)+'s');
 
