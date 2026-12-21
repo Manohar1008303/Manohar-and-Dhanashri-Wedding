@@ -52,8 +52,8 @@ DEFAULT_DETAILS = {
     "brideParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
     "events": [
-        {"name": "Haladi", "when": "31 December 2026 · 6:00 PM", "venue": "Brahmanatha Bhavana, Nipani"},
-        {"name": "Marriage Ceremony", "when": "1 January 2027 · 12:31 PM", "venue": "Brahmanatha Bhavana, Nipani"},
+        {"name": "Haladi", "when": "31 December 2026 · 6:00 PM", "venue": "Brahmanatha Bhavana, Shri Kshetra Stavanadhi"},
+        {"name": "Marriage Ceremony", "when": "1 January 2027 · 12:31 PM", "venue": "Brahmanatha Bhavana, Shri Kshetra Stavanadhi"},
     ],
     "foodNote": "Pure Jain bhojan will be served. Meals are planned before sunset.",
 }
@@ -176,10 +176,10 @@ TEMPLATE = r'''<!doctype html>
 <meta name="invite-version" content="curtains-v5">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{groom}} &amp; {{bride}} · Wedding Invitation</title>
-<meta name="description" content="Together with our families, we invite you to the wedding of {{groom}} &amp; {{bride}} on 1 January 2027 at Brahmanatha Bhavana, Nipani.">
+<meta name="description" content="Together with our families, we invite you to the wedding of {{groom}} &amp; {{bride}} on 1 January 2027 at Brahmanatha Bhavana, Shri Kshetra Stavanadhi.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{groom}} &amp; {{bride}} · Wedding Invitation">
-<meta property="og:description" content="You are warmly invited. 1 January 2027 · Brahmanatha Bhavana, Nipani.">
+<meta property="og:description" content="You are warmly invited. 1 January 2027 · Brahmanatha Bhavana, Shri Kshetra Stavanadhi.">
 <meta property="og:url" content="https://manohar1008303.github.io/Manohar-and-Dhanashri-Wedding/">
 <meta property="og:image" content="https://manohar1008303.github.io/Manohar-and-Dhanashri-Wedding/couple-portrait.jpg">
 <meta name="twitter:card" content="summary_large_image">
