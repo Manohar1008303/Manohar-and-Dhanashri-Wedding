@@ -175,10 +175,10 @@ TEMPLATE = r'''<!doctype html>
 <meta charset="utf-8">
 <meta name="invite-version" content="curtains-v5">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{{bride}} &amp; {{groom}} · Wedding Invitation</title>
-<meta name="description" content="Together with our families, we invite you to the wedding of {{bride}} &amp; {{groom}} on 1 January 2027 at Brahmanatha Bhavana, Nipani.">
+<title>{{groom}} &amp; {{bride}} · Wedding Invitation</title>
+<meta name="description" content="Together with our families, we invite you to the wedding of {{groom}} &amp; {{bride}} on 1 January 2027 at Brahmanatha Bhavana, Nipani.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{bride}} &amp; {{groom}} · Wedding Invitation">
+<meta property="og:title" content="{{groom}} &amp; {{bride}} · Wedding Invitation">
 <meta property="og:description" content="You are warmly invited. 1 January 2027 · Brahmanatha Bhavana, Nipani.">
 <meta property="og:url" content="https://manohar1008303.github.io/Dhanashri-and-Manohar-Wedding/">
 <meta property="og:image" content="https://manohar1008303.github.io/Dhanashri-and-Manohar-Wedding/couple-portrait.jpg">
@@ -444,7 +444,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
 
 <div id="intro" role="dialog" aria-label="Wedding invitation entrance">
   <p class="invited">You are cordially invited</p>
-  <p class="mono foil">{{brideInitial}} &amp; {{groomInitial}}</p>
+  <p class="mono foil">{{groomInitial}} &amp; {{brideInitial}}</p>
   <div class="gate" id="gate">
     <div class="gate-frame"></div>
     <div class="light"></div>
@@ -537,9 +537,9 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
       <div class="scene-text">
         <p class="jj foil unveil u1">|| Jai Jinendra ||</p>
         <p class="we unveil u2">We're getting married</p>
-        <p class="nm foil unveil u3" data-k="bride">{{bride}}</p>
+        <p class="nm foil unveil u3" data-k="groom">{{groom}}</p>
         <p class="amp unveil u4">&amp;</p>
-        <p class="nm foil unveil u5" data-k="groom" style="margin-top:0">{{groom}}</p>
+        <p class="nm foil unveil u5" data-k="bride" style="margin-top:0">{{bride}}</p>
       </div>
     </div>
     <div class="scroll-cue">Scroll ↓</div>
@@ -638,7 +638,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
       <div class="rv"><p class="kicker">Dear guest</p><h2 class="foil">Thank you</h2><svg class="divider"><use href="#div"/></svg></div>
       <div class="lux guest-note rv">
         <p class="msg" data-k="guestNote">{{guestNote}}</p>
-        <p class="sign">With love, <span data-k="bride">{{bride}}</span> &amp; <span data-k="groom">{{groom}}</span></p>
+        <p class="sign">With love, <span data-k="groom">{{groom}}</span> &amp; <span data-k="bride">{{bride}}</span></p>
       </div>
     </div>
   </section>
@@ -647,7 +647,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
     <svg class="icon" width="36" height="40"><use href="#jainsw"/></svg>
     <p class="kicker">|| Jai Jinendra ||</p>
     <p style="margin:0">With love and blessings of our families</p>
-    <p class="script foil"><span data-k="bride">{{bride}}</span> &amp; <span data-k="groom">{{groom}}</span></p>
+    <p class="script foil"><span data-k="groom">{{groom}}</span> &amp; <span data-k="bride">{{bride}}</span></p>
     <p data-k="dateText">{{dateText}}</p>
     <p style="font-size:11px;opacity:.45;margin-top:18px">v5</p>
   </footer>
@@ -780,7 +780,7 @@ const CONFIG=__CONFIG_JSON__;
   $('#revealBtn').addEventListener('click',done);
   const start=new Date(CONFIG.weddingDateISO);
   if(!isNaN(start)){const end=new Date(start.getTime()+4*36e5),f=x=>x.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
-    $('#calBtn').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(CONFIG.bride+' & '+CONFIG.groom+' Wedding')+'&dates='+f(start)+'/'+f(end)+'&location='+encodeURIComponent(CONFIG.mapQuery);}
+    $('#calBtn').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(CONFIG.groom+' & '+CONFIG.bride+' Wedding')+'&dates='+f(start)+'/'+f(end)+'&location='+encodeURIComponent(CONFIG.mapQuery);}
 
   /* Countdown */
   const target=start.getTime(),pad=n=>String(n).padStart(2,'0');
@@ -795,7 +795,7 @@ const CONFIG=__CONFIG_JSON__;
     if(!name){note.textContent='Please add your name.';$('#rName').focus();return;}
     if(!CONFIG.rsvpWhatsApp){note.textContent='RSVP number will be added soon. Thank you!';const r=e.submitter?e.submitter.getBoundingClientRect():null;if(r)burst(r.left+r.width/2,r.top,60);return;}
     const att=document.querySelector('input[name="att"]:checked').value,cnt=$('#rCount').value;
-    const msg='RSVP for '+CONFIG.bride+' & '+CONFIG.groom+"'s wedding\nName: "+name+'\n'+att+'\nGuests: '+cnt;
+    const msg='RSVP for '+CONFIG.groom+' & '+CONFIG.bride+"'s wedding\nName: "+name+'\n'+att+'\nGuests: '+cnt;
     window.open('https://wa.me/'+CONFIG.rsvpWhatsApp+'?text='+encodeURIComponent(msg),'_blank','noopener');note.textContent='Opening WhatsApp…';});
 })();
 </script>
