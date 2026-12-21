@@ -360,6 +360,7 @@ h2{font-family:"Great Vibes",cursive;font-weight:400;font-size:clamp(44px,11vw,6
 .photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .photo{position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:18px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px}
 .photo.wide{grid-column:span 2;aspect-ratio:16/9}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .photo::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(246,227,168,.18),transparent);transform:skewX(-18deg);animation:sweep 5s ease-in-out infinite}
 .timeline{position:relative;text-align:left;max-width:460px;margin:0 auto;padding-left:34px}
 .timeline .rail{position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--foil);transform-origin:top;transform:scaleY(0);transition:transform 2s ease}
@@ -586,8 +587,8 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
 
   <section id="photos">
     <div class="wrap">
-      <div class="rv"><p class="kicker">Moments</p><h2 class="foil">Our photos</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Couple photos will go here.</p></div>
-      <div class="photos rv"><div class="photo wide lux">Photo 1</div><div class="photo lux">Photo 2</div><div class="photo lux">Photo 3</div></div>
+      <div class="rv"><p class="kicker">Moments</p><h2 class="foil">Our photos</h2><svg class="divider"><use href="#div"/></svg><p class="lead">A few moments we cherish.</p></div>
+      <div class="photos rv"><div class="photo wide lux"><img src="photos/family.jpg" alt="Manohar and Dhanashri with their parents" loading="lazy"></div><div class="photo lux"><img src="photos/couple-garland.jpg" alt="Manohar and Dhanashri with garlands" loading="lazy" style="object-position:50% 28%"></div><div class="photo lux"><img src="photos/couple-portrait.jpg" alt="Manohar and Dhanashri" loading="lazy" style="object-position:50% 30%"></div></div>
     </div>
   </section>
 
