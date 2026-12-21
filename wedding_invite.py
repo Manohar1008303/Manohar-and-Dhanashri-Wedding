@@ -32,7 +32,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "index.html"
 DETAILS_FILE = HERE / "details.json"
 DOWNLOADS = Path.home() / "Downloads"
-SITE = "https://manohar1008303.github.io/Dhanashri-and-Manohar-Wedding/"
+SITE = "https://manohar1008303.github.io/Manohar-and-Dhanashri-Wedding/"
 CHECK_EVERY = 2  # seconds
 
 # Default details: used only the first time, to create details.json.
@@ -180,8 +180,8 @@ TEMPLATE = r'''<!doctype html>
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{groom}} &amp; {{bride}} · Wedding Invitation">
 <meta property="og:description" content="You are warmly invited. 1 January 2027 · Brahmanatha Bhavana, Nipani.">
-<meta property="og:url" content="https://manohar1008303.github.io/Dhanashri-and-Manohar-Wedding/">
-<meta property="og:image" content="https://manohar1008303.github.io/Dhanashri-and-Manohar-Wedding/couple-portrait.jpg">
+<meta property="og:url" content="https://manohar1008303.github.io/Manohar-and-Dhanashri-Wedding/">
+<meta property="og:image" content="https://manohar1008303.github.io/Manohar-and-Dhanashri-Wedding/couple-portrait.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
