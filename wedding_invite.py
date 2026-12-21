@@ -48,7 +48,7 @@ DEFAULT_DETAILS = {
     "rsvpWhatsApp": "",
     "groomBrother": "Sandip Mahavir Gourai",
     "groomParents": "Mr. [Father's name] & Mrs. [Mother's name]",
-    "brideSister": "Vishakha Shubham Patil",
+    "brideSister": "Vishakha & Shubham Patil",
     "brideParents": "Mr. [Father's name] & Mrs. [Mother's name]",
     "guestNote": "Your presence and blessings mean the world to us. We can't wait to celebrate this new beginning with you.",
     "events": [
@@ -589,7 +589,7 @@ footer .script{font-family:"Great Vibes",cursive;font-size:56px;margin:8px 0}
       <div class="rv"><p class="kicker">Our families</p><h2 class="foil">With their blessings</h2><svg class="divider"><use href="#div"/></svg><p class="lead">Together with our families, we joyfully invite you.</p></div>
       <div class="families rv">
         <div class="lux"><p class="kicker">The groom</p><p class="fn foil" data-k="groom">{{groom}}</p><p class="of">Son of</p><p class="pn" data-k="groomParents">{{groomParents}}</p><p class="of" style="margin-top:14px">With his brother</p><p class="pn" data-k="groomBrother">{{groomBrother}}</p></div>
-        <div class="lux"><p class="kicker">The bride</p><p class="fn foil" data-k="bride">{{bride}}</p><p class="of">Daughter of</p><p class="pn" data-k="brideParents">{{brideParents}}</p><p class="of" style="margin-top:14px">With her sister</p><p class="pn" data-k="brideSister">{{brideSister}}</p></div>
+        <div class="lux"><p class="kicker">The bride</p><p class="fn foil" data-k="bride">{{bride}}</p><p class="of">Daughter of</p><p class="pn" data-k="brideParents">{{brideParents}}</p><p class="of" style="margin-top:14px">With her sister &amp; brother-in-law</p><p class="pn" data-k="brideSister">{{brideSister}}</p></div>
       </div>
     </div>
   </section>
